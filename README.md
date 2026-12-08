@@ -6,8 +6,7 @@ She is a helpful work assistant that runs on the Atlassian Rovo MCP tools, on to
 
 ## Why
 
-Work tools are alarm systems that never shut off. A person under constant false alarm cannot rank anything. Jane answers with order, priority, and empathy, following Harmonia's philosophy: the reply adjusts to the person's stated capacity, everything is recoverable, and nothing she holds is used against the person she is helping. 
-[Harmonia](https://github.com/vsm1996/harmonia-ui) 
+Work tools are alarm systems that never shut off. A person under constant false alarm cannot rank anything. Jane answers with order, priority, and empathy, following [Harmonia's](https://github.com/vsm1996/harmonia-ui) philosophy: the reply adjusts to the person's stated capacity, everything is recoverable, and nothing she holds is used against the person she is helping.
 
 ## What Jane does
 
