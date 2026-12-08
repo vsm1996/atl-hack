@@ -106,6 +106,21 @@ A Confluence database titled "Jane ledger" with these columns:
 
 Jane offers to create the ledger if it is missing.
 
+## Seed your own ledger
+
+The live ledger stays in Confluence, because that is where Jane reads it. This repo carries a seed copy so you can stand up the same demo on your own sandbox:
+
+- `sample/ledger.csv`: six sample entries with the ten ledger columns
+- `sample/decision-records.md`: the record behind each entry, with its named approver
+
+To use them:
+
+1. Create a Confluence page from `sample/decision-records.md`.
+2. Create a Confluence database titled "Jane ledger" and import `sample/ledger.csv`.
+3. Point each row's `source` at your new records page, and swap the `applies_to` keys for issues on your site.
+
+The seed shows all three things `check` can find: J-2 replaces J-1 (superseded), J-3 and J-5 are live decisions (conflict), and J-4 has no approver (proposed).
+
 ## Try it in a sandbox
 
 If your own plate is empty on a sandbox site, say "Jane, demo as [name]" and confirm the site holds sample data. She runs order, resume and check for that sample person, read-only, and labels every reply as a demo.
@@ -121,8 +136,10 @@ If your own plate is empty on a sandbox site, say "Jane, demo as [name]" and con
 ```
 .claude-plugin/plugin.json   plugin manifest
 skills/jane/SKILL.md         Jane herself
+sample/ledger.csv            seed ledger, sample data
+sample/decision-records.md   the records the seed points to
 ```
 
 ## Data
 
-Sample data only. Nothing in this repo comes from a client system. The sample ledger and its decision records live in the hackfest sandbox, not here.
+Sample data only. Nothing in this repo comes from a client system. The files in `sample/` are a seed copy of the demo ledger. The people and tickets in them are sandbox samples.

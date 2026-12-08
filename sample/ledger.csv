@@ -1,0 +1,7 @@
+id,topic,status,value,decided_by,date,source,replaces,applies_to,logged_by
+J-1,Compliance checklist approach,Decided,Each team writes and maintains its own compliance checklist,Cassi Owens,2025-03-10,decision-records.md#j-1-compliance-checklist-approach,,LEO-40|LEO-33|LEO-27,Sample seed
+J-2,Compliance checklist approach,Decided,One shared compliance checklist owned by Legal replaces the per-team checklists,Jennifer Evans,2026-11-20,decision-records.md#j-2-compliance-checklist-approach-revised,J-1,LEO-47,Sample seed
+J-3,AI feature launch gate,Decided,Encryption standards must be approved before any AI feature ships,Mitch Davis,2026-11-24,decision-records.md#j-3-ai-feature-launch-gate,,LEO-48,Sample seed
+J-4,Client chatbot build or buy,Proposed,Build the client chatbot in house instead of buying one,,2026-11-18,decision-records.md#j-4-client-chatbot-build-or-buy,,SALES-28,Sample seed
+J-5,Error reduction strategy owner,Decided,Engineering owns the error reduction strategy for the sales tools,Emma Paris,2026-12-01,decision-records.md#j-5-error-reduction-strategy-owner,,SALES-13,Sample seed
+J-6,Educational video length,Decided,Educational videos ship as clips under two minutes,Cassi Owens,2026-10-30,decision-records.md#j-6-educational-video-length,,MC-58|MC-54,Sample seed
