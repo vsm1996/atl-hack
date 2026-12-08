@@ -1,0 +1,8 @@
+{
+  "name": "jane",
+  "version": "0.1.0",
+  "description": "Jane: a helpful, capacity-aware work assistant on Atlassian's MCP tools. She keeps a Decision Ledger, checks work against it, and puts one person's workload in order.",
+  "author": { "name": "Vanessa Martin" },
+  "repository": "https://github.com/vsm1996/atl-hack",
+  "keywords": ["atlassian", "jira", "confluence", "rovo", "mcp", "decisions", "capacity"]
+}
